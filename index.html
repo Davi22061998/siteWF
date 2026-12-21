@@ -3,172 +3,271 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WF Elétrica | Instalações e Manutenções em Indaiatuba e região</title>
+    <title>WF Elétrica | Instalações e Manutenções Elétricas em Indaiatuba e região</title>
     <meta name="description" content="Instalações e manutenções elétricas residenciais, prediais e industriais em Indaiatuba, Campinas, Salto, Itu e região. Profissional certificado NR-10. Peça seu orçamento pelo WhatsApp.">
-    <meta name="theme-color" content="#000000">
-    <link rel="icon" type="image/png" href="image/logo.png">
+    <meta name="theme-color" content="#0E0E0E">
+
+    <!-- Compartilhamento (WhatsApp, Facebook etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="WF Elétrica | Instalações Elétricas em Indaiatuba e região">
+    <meta property="og:description" content="Elétrica residencial, predial e industrial com segurança e normas técnicas. Orçamento pelo WhatsApp.">
+    <meta property="og:image" content="image/logo-wf.png">
+    <meta property="og:locale" content="pt_BR">
+
+    <link rel="icon" type="image/png" href="image/logo-wf.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- ===== Cabeçalho ===== -->
     <header id="topo">
-        <a href="#inicio" class="logo-text">WF <span>ELÉTRICA</span></a>
+        <a href="#inicio" class="marca" aria-label="WF Elétrica - início">
+            <img src="image/logo-wf.png" alt="WF Elétrica" width="600" height="386">
+        </a>
 
-        <div class="header-right">
-            <nav id="menu" aria-label="Navegação principal">
-                <a href="#sobre">Sobre Nós</a>
-                <a href="#servicos">Serviços</a>
-                <a href="#regiao">Área de Atendimento</a>
-                <a href="#contato">Contato</a>
-                <a href="#" class="nav-cta" data-wpp="Olá! Vim pelo site e gostaria de um orçamento."><i class="fab fa-whatsapp"></i> Orçamento</a>
-            </nav>
-            <img src="image/logo.png" alt="Logo WF Elétrica" class="logo-topo">
-            <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
+        <nav id="menu" aria-label="Navegação principal">
+            <a href="#sobre">Quem Somos</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#trabalhos">Conheça nosso trabalho</a>
+            <a href="#regiao">Onde Atendemos</a>
+            <a href="#contato">Contato</a>
+            <a href="#" class="nav-cta" data-wpp="Olá! Vim pelo site e gostaria de um orçamento."><i class="fab fa-whatsapp"></i> Orçamento</a>
+        </nav>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+            <span></span><span></span><span></span>
+        </button>
     </header>
 
+    <!-- ===== Hero ===== -->
     <section class="hero" id="inicio">
         <div class="hero-content">
             <p class="hero-tag anim" style="--i:0"><i class="fas fa-bolt"></i> Indaiatuba e região</p>
-            <h1 class="anim" style="--i:1">Especialistas em <span>Instalações Elétricas</span></h1>
-            <p class="hero-sub anim" style="--i:2">Segurança, eficiência e credibilidade para sua residência ou empresa.</p>
+            <h1 class="anim" style="--i:1">Serviços elétricos com <span>organização, limpeza e confiabilidade</span></h1>
+            <p class="hero-sub anim" style="--i:2">Elétrica residencial, predial e industrial executada por profissional certificado NR-10, dentro das normas técnicas e com o local sempre entregue limpo.</p>
             <div class="hero-btns anim" style="--i:3">
-                <a href="#" class="btn-laranja" data-wpp="Olá! Vim pelo site e gostaria de solicitar um orçamento."><i class="fab fa-whatsapp"></i> Solicite um Orçamento</a>
-                <a href="#servicos" class="btn-borda">Ver serviços</a>
+                <a href="#" class="btn btn-laranja" data-wpp="Olá! Vim pelo site e gostaria de solicitar um orçamento."><i class="fab fa-whatsapp"></i> Solicitar orçamento</a>
+                <a href="#trabalhos" class="btn btn-borda">Ver trabalhos realizados</a>
             </div>
         </div>
         <a href="#sobre" class="scroll-hint" aria-label="Rolar para baixo"><i class="fas fa-chevron-down"></i></a>
     </section>
 
+    <!-- ===== Faixa de confiança ===== -->
     <div class="confianca">
-        <div><i class="fas fa-shield-halved"></i> Profissional certificado NR-10</div>
-        <div><i class="fas fa-clipboard-check"></i> Projetos conforme normas técnicas</div>
-        <div><i class="fas fa-location-dot"></i> Atendimento em 6 cidades</div>
-        <div><i class="fab fa-whatsapp"></i> Orçamento direto pelo WhatsApp</div>
+        <div><i class="fas fa-shield-halved"></i><span>Profissional certificado <strong>NR-10</strong></span></div>
+        <div><i class="fas fa-clipboard-check"></i><span>Serviços conforme <strong>normas técnicas</strong></span></div>
+        <div><i class="fas fa-location-dot"></i><span>Atendimento em <strong>6 cidades</strong></span></div>
+        <div><i class="fab fa-whatsapp"></i><span>Orçamento direto pelo <strong>WhatsApp</strong></span></div>
     </div>
 
+    <!-- ===== Quem somos ===== -->
     <section id="sobre">
-        <h2 class="titulo-secao" data-aos="fade-up">Quem Somos</h2>
         <div class="sobre-container">
-            <div data-aos="fade-right">
-                <h3>Experiência e Formação Técnica</h3>
-                <p>Com anos de experiência no mercado elétrico, o eletricista responsável pela WF Elétrica possui formação técnica especializada e certificações de segurança atualizadas (NR-10). Nosso compromisso é entregar projetos que seguem rigorosamente as normas técnicas, garantindo não apenas o funcionamento perfeito, mas a integridade e segurança do seu patrimônio.</p>
+            <div class="sobre-img" data-aos="fade-right">
+                <img src="image/foto1-web.jpg" alt="Eletricista da WF Elétrica trabalhando" loading="lazy">
+                <div class="selo-nr10"><i class="fas fa-shield-halved"></i><div><strong>NR-10</strong><span>Segurança em eletricidade</span></div></div>
             </div>
-            <div class="sobre-img" data-aos="fade-left">
-                <img src="image/foto1.jpg" alt="Eletricista trabalhando" loading="lazy">
+            <div data-aos="fade-left">
+                <p class="sobretitulo">Quem somos</p>
+                <h2 class="titulo">Experiência e formação técnica a serviço do seu patrimônio</h2>
+                <p>A WF Elétrica tem à frente o eletricista <strong>Wellington Françozo</strong>, com formação técnica especializada e certificação de segurança NR-10 atualizada. Cada serviço segue rigorosamente as normas técnicas, garantindo o funcionamento correto e a segurança de quem usa a instalação no dia a dia.</p>
+                <ul class="pilares">
+                    <li><i class="fas fa-layer-group"></i><div><strong>Organização</strong><span>Serviço planejado, material separado e obra arrumada durante todo o trabalho.</span></div></li>
+                    <li><i class="fas fa-broom"></i><div><strong>Limpeza</strong><span>Proteção do ambiente e local entregue limpo ao final do serviço.</span></div></li>
+                    <li><i class="fas fa-shield-halved"></i><div><strong>Confiabilidade</strong><span>Normas técnicas, NR-10, transparência no orçamento e compromisso com o combinado.</span></div></li>
+                </ul>
             </div>
         </div>
 
         <div class="mvv-grid">
             <div class="mvv-card" data-aos="fade-up" data-aos-delay="0">
                 <i class="fas fa-bullseye"></i>
-                <h4>Missão</h4>
+                <h3>Missão</h3>
                 <p>Fornecer soluções elétricas seguras e eficientes, superando as expectativas dos clientes com serviços de alta qualidade.</p>
             </div>
             <div class="mvv-card" data-aos="fade-up" data-aos-delay="120">
                 <i class="fas fa-eye"></i>
-                <h4>Visão</h4>
-                <p>Ser uma empresa referência em serviços elétricos na região metropolitana de Campinas.</p>
+                <h3>Visão</h3>
+                <p>Ser referência em serviços elétricos na região metropolitana de Campinas.</p>
             </div>
             <div class="mvv-card" data-aos="fade-up" data-aos-delay="240">
                 <i class="fas fa-handshake"></i>
-                <h4>Valores</h4>
-                <p>Segurança em primeiro lugar, transparência técnica, pontualidade e respeito ao cliente.</p>
+                <h3>Valores</h3>
+                <p>Segurança em primeiro lugar, organização, limpeza, transparência técnica e respeito ao cliente.</p>
             </div>
         </div>
     </section>
 
+    <!-- ===== Serviços ===== -->
     <section id="servicos" class="fundo-cinza">
-        <h2 class="titulo-secao" data-aos="fade-up">Nossos Serviços</h2>
+        <div class="cabecalho-secao" data-aos="fade-up">
+            <p class="sobretitulo">O que fazemos</p>
+            <h2 class="titulo">Nossos serviços</h2>
+            <p class="subtitulo">Da troca de uma tomada à montagem de um painel industrial, cada serviço recebe o mesmo cuidado técnico.</p>
+        </div>
 
-        <div class="swiper mySwiper" data-aos="fade-up" data-aos-delay="150">
-            <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                    <img src="image/residencial.jpg" alt="Elétrica Residencial" class="servico-img" loading="lazy">
-                    <div class="servico-info">
-                        <h3>Elétrica Residencial</h3>
-                        <p>Instalação de tomadas, iluminação, quadros de distribuição, chuveiros e automação residencial.</p>
-                        <a href="#" class="servico-link" data-wpp="Olá! Gostaria de um orçamento de elétrica residencial.">Pedir orçamento <i class="fab fa-whatsapp"></i></a>
-                    </div>
+        <div class="servicos-grid">
+            <article class="servico-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="servico-img"><img src="image/residencial-web.jpg" alt="Elétrica residencial" loading="lazy"></div>
+                <div class="servico-info"><span class="servico-icone"><i class="fas fa-house"></i></span>
+                    <h3>Elétrica Residencial</h3>
+                    <p>Tomadas, iluminação, quadros de distribuição, chuveiros, disjuntores e automação residencial.</p>
+                    <a href="#" class="servico-link" data-wpp="Olá! Gostaria de um orçamento de elétrica residencial.">Pedir orçamento <i class="fas fa-arrow-right"></i></a>
                 </div>
-                <div class="swiper-slide">
-                    <img src="image/predial.jpg" alt="Elétrica Predial e Comercial" class="servico-img" loading="lazy">
-                    <div class="servico-info">
-                        <h3>Elétrica Predial e Comercial</h3>
-                        <p>Manutenção preventiva, cabeamento estruturado, iluminação de emergência e adequação de carga.</p>
-                        <a href="#" class="servico-link" data-wpp="Olá! Gostaria de um orçamento de elétrica predial/comercial.">Pedir orçamento <i class="fab fa-whatsapp"></i></a>
-                    </div>
+            </article>
+            <article class="servico-card" data-aos="fade-up" data-aos-delay="120">
+                <div class="servico-img"><img src="image/predial-web.jpg" alt="Elétrica predial e comercial" loading="lazy"></div>
+                <div class="servico-info"><span class="servico-icone"><i class="fas fa-building"></i></span>
+                    <h3>Elétrica Predial e Comercial</h3>
+                    <p>Manutenção preventiva, cabeamento estruturado, iluminação de emergência e adequação de carga.</p>
+                    <a href="#" class="servico-link" data-wpp="Olá! Gostaria de um orçamento de elétrica predial/comercial.">Pedir orçamento <i class="fas fa-arrow-right"></i></a>
                 </div>
-                <div class="swiper-slide">
-                    <img src="image/industrial.jpg" alt="Elétrica Industrial" class="servico-img" loading="lazy">
-                    <div class="servico-info">
-                        <h3>Elétrica Industrial</h3>
-                        <p>Montagem de painéis de comando, infraestrutura pesada, motores e sistemas trifásicos complexos.</p>
-                        <a href="#" class="servico-link" data-wpp="Olá! Gostaria de um orçamento de elétrica industrial.">Pedir orçamento <i class="fab fa-whatsapp"></i></a>
-                    </div>
+            </article>
+            <article class="servico-card" data-aos="fade-up" data-aos-delay="240">
+                <div class="servico-img"><img src="image/industrial-web.jpg" alt="Elétrica industrial" loading="lazy"></div>
+                <div class="servico-info"><span class="servico-icone"><i class="fas fa-industry"></i></span>
+                    <h3>Elétrica Industrial</h3>
+                    <p>Montagem de painéis de comando, infraestrutura pesada, motores e sistemas trifásicos.</p>
+                    <a href="#" class="servico-link" data-wpp="Olá! Gostaria de um orçamento de elétrica industrial.">Pedir orçamento <i class="fas fa-arrow-right"></i></a>
                 </div>
-            </div>
-            <div class="swiper-pagination"></div>
+            </article>
         </div>
     </section>
 
-    <section id="regiao">
-        <h2 class="titulo-secao" data-aos="fade-up">Onde Atendemos</h2>
+    <!-- ===== Conheça nosso trabalho (galeria) ===== -->
+    <section id="trabalhos" class="fundo-escuro">
+        <div class="cabecalho-secao" data-aos="fade-up">
+            <p class="sobretitulo">Portfólio</p>
+            <h2 class="titulo">Conheça nosso trabalho</h2>
+            <p class="subtitulo">Serviços realizados pela WF Elétrica. Clique em uma foto para ampliar.</p>
+        </div>
+
+        <div class="galeria-wrap" data-aos="fade-up" data-aos-delay="120">
+            <div class="swiper galeria">
+                <div class="swiper-wrapper" id="galeriaSlides"><!-- preenchido pelo script.js --></div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <button class="galeria-nav galeria-prev" aria-label="Foto anterior"><i class="fas fa-chevron-left"></i></button>
+            <button class="galeria-nav galeria-next" aria-label="Próxima foto"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <div class="galeria-cta" data-aos="fade-up">
+            <p>Gostou do resultado? Seu projeto pode ser o próximo.</p>
+            <a href="#" class="btn btn-laranja" data-wpp="Olá! Vi os trabalhos no site e gostaria de um orçamento."><i class="fab fa-whatsapp"></i> Quero um orçamento</a>
+        </div>
+    </section>
+
+    <!-- Visualizador de foto ampliada -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+        <button class="lb-fechar" aria-label="Fechar"><i class="fas fa-xmark"></i></button>
+        <button class="lb-nav lb-prev" aria-label="Foto anterior"><i class="fas fa-chevron-left"></i></button>
+        <figure>
+            <img id="lbImg" alt="">
+            <figcaption id="lbLegenda"></figcaption>
+        </figure>
+        <button class="lb-nav lb-next" aria-label="Próxima foto"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- ===== Como funciona ===== -->
+    <section id="como-funciona">
+        <div class="cabecalho-secao" data-aos="fade-up">
+            <p class="sobretitulo">Simples e transparente</p>
+            <h2 class="titulo">Como funciona o atendimento</h2>
+        </div>
+        <ol class="passos">
+            <li data-aos="fade-up" data-aos-delay="0">
+                <span class="passo-num">1</span>
+                <i class="fas fa-comments"></i>
+                <h3>Entre em contato</h3>
+                <p>Fale com a gente pelo WhatsApp, telefone ou e-mail e conte qual serviço você precisa.</p>
+            </li>
+            <li data-aos="fade-up" data-aos-delay="120">
+                <span class="passo-num">2</span>
+                <i class="fas fa-file-invoice"></i>
+                <h3>Orçamento</h3>
+                <div class="orcamento-tipos">
+                    <div><strong><i class="fas fa-camera"></i> Serviços simples</strong><span>Descreva sua necessidade e envie uma foto que já fazemos o orçamento.</span></div>
+                    <div><strong><i class="fas fa-helmet-safety"></i> Serviços complexos e obras completas</strong><span>Agendamos uma visita técnica ao local para um orçamento preciso.</span></div>
+                </div>
+            </li>
+            <li data-aos="fade-up" data-aos-delay="240">
+                <span class="passo-num">3</span>
+                <i class="fas fa-screwdriver-wrench"></i>
+                <h3>Execução organizada</h3>
+                <p>Serviço dentro das normas, com o local organizado durante o trabalho, testes finais e ambiente entregue limpo.</p>
+            </li>
+        </ol>
+    </section>
+
+    <!-- ===== Região ===== -->
+    <section id="regiao" class="fundo-cinza">
         <div class="regiao-container">
             <div data-aos="fade-right">
-                <p>Nossas equipes estão estrategicamente posicionadas para atender com rapidez as principais cidades da região:</p>
-                <ul class="lista-cidades">
-                    <li><i class="fas fa-map-marker-alt"></i> Indaiatuba (Sede)</li>
-                    <li><i class="fas fa-map-marker-alt"></i> Campinas</li>
-                    <li><i class="fas fa-map-marker-alt"></i> Salto</li>
-                    <li><i class="fas fa-map-marker-alt"></i> Itu</li>
-                    <li><i class="fas fa-map-marker-alt"></i> Elias Fausto</li>
-                    <li><i class="fas fa-map-marker-alt"></i> Monte Mor</li>
+                <p class="sobretitulo">Área de atendimento</p>
+                <h2 class="titulo">Onde atendemos</h2>
+                <p>Sediada em Indaiatuba, a WF Elétrica atende com agilidade as principais cidades da região:</p>
+                <ul class="lista-cidades" id="listaCidades">
+                    <li><button data-cidade="indaiatuba"><i class="fas fa-location-dot"></i> Indaiatuba <small>Sede</small></button></li>
+                    <li><button data-cidade="campinas"><i class="fas fa-location-dot"></i> Campinas</button></li>
+                    <li><button data-cidade="salto"><i class="fas fa-location-dot"></i> Salto</button></li>
+                    <li><button data-cidade="itu"><i class="fas fa-location-dot"></i> Itu</button></li>
+                    <li><button data-cidade="elias-fausto"><i class="fas fa-location-dot"></i> Elias Fausto</button></li>
+                    <li><button data-cidade="monte-mor"><i class="fas fa-location-dot"></i> Monte Mor</button></li>
                 </ul>
+                <p class="mapa-dica"><i class="fas fa-hand-pointer"></i> Clique em uma cidade para vê-la no mapa.</p>
                 <p class="regiao-nota">Não encontrou sua cidade? <a href="#" data-wpp="Olá! Vocês atendem na minha cidade?">Pergunte pelo WhatsApp</a>.</p>
             </div>
             <div class="mapa" data-aos="fade-left">
-                <iframe title="Mapa de Indaiatuba - SP" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117565.31102951759!2d-47.30403328574345!3d-23.087402636544977!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8b37b6dcba487%3A0x633daea504005b76!2sIndaiatuba%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1698745000000!5m2!1spt-BR!2sbr" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div id="mapaWF" role="application" aria-label="Mapa interativo das cidades atendidas pela WF Elétrica"></div>
+                <button class="mapa-reset" id="mapaReset" aria-label="Ver todas as cidades"><i class="fas fa-expand"></i> Ver todas</button>
             </div>
         </div>
     </section>
 
-    <section class="cta-final" data-aos="fade-up">
-        <h2>Precisa de um eletricista de confiança?</h2>
-        <p>Conte o que você precisa e receba seu orçamento pelo WhatsApp.</p>
-        <a href="#" class="btn-laranja" data-wpp="Olá! Vim pelo site e gostaria de solicitar um orçamento."><i class="fab fa-whatsapp"></i> Chamar no WhatsApp</a>
+    <!-- ===== Chamada final ===== -->
+    <section class="cta-final">
+        <div class="cta-box" data-aos="zoom-in">
+            <div>
+                <h2>Precisa de um eletricista de confiança?</h2>
+                <p>Conte o que você precisa e receba seu orçamento pelo WhatsApp.</p>
+            </div>
+            <a href="#" class="btn btn-branco" data-wpp="Olá! Vim pelo site e gostaria de solicitar um orçamento."><i class="fab fa-whatsapp"></i> Chamar no WhatsApp</a>
+        </div>
     </section>
 
+    <!-- ===== Rodapé ===== -->
     <footer id="contato">
         <div class="footer-grid">
-            <div>
-                <h3>WF <span>Elétrica</span></h3>
-                <p>Soluções em Energia</p>
-                <p>Indaiatuba - SP</p>
+            <div class="footer-marca">
+                <div class="footer-logo"><img src="image/logo-wf.png" alt="WF Elétrica" loading="lazy"></div>
+                <p>Instalações e manutenções elétricas residenciais, prediais e industriais em Indaiatuba e região.</p>
+                <p class="responsavel"><i class="fas fa-user-gear"></i> Responsável técnico: Wellington Françozo</p>
             </div>
             <div>
                 <h4>Contato</h4>
                 <p><a href="#" data-fone><i class="fas fa-phone"></i> <span data-fone-texto></span></a></p>
                 <p><a href="#" data-wpp="Olá! Vim pelo site."><i class="fab fa-whatsapp"></i> WhatsApp</a></p>
-                <p><a href="mailto:contato@wfeletrica.com.br"><i class="fas fa-envelope"></i> wellington.francozo95@gmail.com</a></p>
+                <p><a href="mailto:comercialwfeletrica@outlook.com"><i class="fas fa-envelope"></i> comercialwfeletrica@outlook.com</a></p>
+                <p><i class="fas fa-location-dot"></i> Indaiatuba - SP</p>
             </div>
             <div>
                 <h4>Navegue</h4>
-                <p><a href="#sobre">Sobre Nós</a></p>
+                <p><a href="#sobre">Quem Somos</a></p>
                 <p><a href="#servicos">Serviços</a></p>
-                <p><a href="#regiao">Área de Atendimento</a></p>
+                <p><a href="#trabalhos">Conheça nosso trabalho</a></p>
+                <p><a href="#regiao">Onde Atendemos</a></p>
             </div>
         </div>
-        <p class="copy">&copy; 2026 WF Elétrica. Todos os direitos reservados.</p>
+        <p class="copy">&copy; <span id="ano">2026</span> WF Elétrica. Todos os direitos reservados.</p>
     </footer>
 
     <a href="#" class="wpp-flutuante" data-wpp="Olá! Vim pelo site e gostaria de um orçamento." aria-label="Falar no WhatsApp">
@@ -177,6 +276,7 @@
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

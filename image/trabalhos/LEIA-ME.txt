@@ -1,0 +1,15 @@
+COMO TROCAR AS FOTOS DO SITE
+
+1) CARROSSEL "Conheca nosso trabalho" (ate 10 fotos)
+   Coloque as fotos NESTA pasta com os nomes 01.jpg, 02.jpg ... 10.jpg.
+   O site mostra automaticamente so as que existirem.
+   Legenda e categoria (opcionais): edite a lista GALERIA no inicio do script.js.
+
+2) FOTO DE CAPA (topo do site)
+   Salve como image\capa.jpg  (foto horizontal). Se nao existir, usa a atual.
+
+3) FOTOS DOS SERVICOS
+   Substitua mantendo o nome:
+   image\residencial-web.jpg / image\predial-web.jpg / image\industrial-web.jpg
+
+Dica: fotos com ate ~1600px de largura e menos de 500 KB deixam o site rapido.
